@@ -1,2 +1,7 @@
-# My_first_website
-This is for my first project.
+This is my first GitHub practice project.I am a computer Science Engineering student learning Python,Git and GitHub.
+-Python
+-Java
+-Git
+-GitHub
+-Data Structures
+To build real-world software projects and improve my development skills.
